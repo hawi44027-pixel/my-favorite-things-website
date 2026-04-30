@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>my first website</title>
+        
+    </head>
+    <body>
+        <form action="action_page.php" method="post">
+            <div>
+            <label for="fname">first name:</label>
+            <input type="text" id="fname" name="fname" placeholder="Hawi" required>
+            </div>
+            <br>
+            <div>
+            <label for="lname">last name:</label>
+            <input type="text" id="lname" name="lname" placeholder="Kebede" required >
+            </div>
+            <br>
+            <div>
+                <label for="pass">Password:</label>
+                <input type="password" id="pass" name="pass" maxlength="12" required>  
+            </div>
+            <br>
+            <div>
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" placeholder="example@email.com" required>
+            </div>
+            <br>
+            <div>
+                <label for="phone">phone number:</label>
+                <input type="tel" idi="phone" name="phone" placeholder="+2519********">
+            </div>
+            <br>
+            <div>
+                <label for="bdate">Birth Date:</label>
+                <input type="date" id="bdate" name="bdate">
+            </div>
+            <br>
+            <div>
+                <label for="quantity">Quantitiy : </label>
+                <input type="number" id="quantity" name="quantity" nin="0" max="1"> 
+            </div>
+            <br>
+            <div>
+                <label for="title">Mr.</label>
+                <input type="radio" name="title" value="mr."> 
+                <label for="title">Ms.</label>
+                <input type="radio"  name="title" value="ms.">
+                <label for="title">PHD</label>
+                <input type="radio" name="title" value="phd">
+            </div>
+            <br>
+            <div>
+                <label for="payement">Payment</label>
+                <select id="payement" name="payement">
+                    <option value="visa">Visa</option>
+                    <option value="master card">Master Card</option>
+                    <option value="apple pay">Apple Pay</option>
+                </select>
+            </div>
+            <br>
+            <div>
+                <label for="subscribe">Subscribe : </label>
+                <input type="checkbox" id="subscribe" name="subscribe">
+            </div>
+            <br>
+            <div>
+                <input type="reset">
+                <input type="submit">
+            </div>
+            
+        </form>
+    </body>
+</html>
